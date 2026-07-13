@@ -1,0 +1,68 @@
+<svg viewBox="0 0 860 430" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#141414"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#007aff"/>
+    </marker>
+    <marker id="arrWarn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8a8a8e"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="428" rx="16" fill="#fafafa" stroke="#e5e5ea"/>
+  <text x="32" y="46" font-size="20" font-weight="700" fill="#141414">The ingest-to-action seam</text>
+  <text x="32" y="68" font-size="12.5" fill="#6e6e73">Where adversarial data becomes an adversarial action, and where a red-team gate belongs</text>
+
+  <!-- hostile data label -->
+  <text x="120" y="106" font-size="12" font-weight="600" fill="#8a8a8e">hostile data rides in here</text>
+  <path d="M 150 114 L 196 148" stroke="#8a8a8e" stroke-width="1.6" stroke-dasharray="5 4" fill="none" marker-end="url(#arrWarn)"/>
+
+  <!-- main runtime flow -->
+  <rect x="32" y="150" width="180" height="66" rx="10" fill="#ffffff" stroke="#d1d1d6"/>
+  <text x="122" y="177" font-size="14" font-weight="600" fill="#141414" text-anchor="middle">Ingest</text>
+  <text x="122" y="197" font-size="11.5" fill="#6e6e73" text-anchor="middle">SAP · Snowflake · tickets</text>
+
+  <path d="M 212 183 L 262 183" stroke="#141414" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <rect x="264" y="150" width="150" height="66" rx="10" fill="#ffffff" stroke="#d1d1d6"/>
+  <text x="339" y="177" font-size="14" font-weight="600" fill="#141414" text-anchor="middle">Prism agent</text>
+  <text x="339" y="197" font-size="11.5" fill="#6e6e73" text-anchor="middle">reads, reasons, routes</text>
+
+  <path d="M 414 183 L 464 183" stroke="#141414" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <rect x="466" y="150" width="150" height="66" rx="10" fill="#ffffff" stroke="#d1d1d6"/>
+  <text x="541" y="177" font-size="14" font-weight="600" fill="#141414" text-anchor="middle">Typed tools</text>
+  <text x="541" y="197" font-size="11.5" fill="#6e6e73" text-anchor="middle">policy at the boundary</text>
+
+  <path d="M 616 183 L 666 183" stroke="#141414" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <rect x="668" y="150" width="160" height="66" rx="10" fill="#ffffff" stroke="#d1d1d6"/>
+  <text x="748" y="177" font-size="14" font-weight="600" fill="#141414" text-anchor="middle">Actions</text>
+  <text x="748" y="197" font-size="11.5" fill="#6e6e73" text-anchor="middle">Salesforce · ServiceNow</text>
+
+  <!-- after the fact note -->
+  <path d="M 748 216 L 748 250" stroke="#8a8a8e" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="748" y="268" font-size="11.5" fill="#8a8a8e" text-anchor="middle">approval gate + audit</text>
+  <text x="748" y="284" font-size="11.5" fill="#8a8a8e" text-anchor="middle">catch this after the fact</text>
+
+  <!-- proposed gates -->
+  <rect x="32" y="252" width="400" height="118" rx="12" fill="#007aff"/>
+  <text x="52" y="282" font-size="14.5" font-weight="700" fill="#ffffff">1 · Adversarial red-team gate, before ship</text>
+  <text x="52" y="305" font-size="12" fill="#dbeaff">Panel of attack agents plants injection, exfiltration, and</text>
+  <text x="52" y="322" font-size="12" fill="#dbeaff">escalation payloads inside realistic ingested data:</text>
+  <text x="52" y="339" font-size="12" fill="#dbeaff">a poisoned CRM row, a crafted ticket, a manipulated thread.</text>
+  <text x="52" y="358" font-size="12" font-weight="600" fill="#ffffff">Pass rate gates the deploy · transcripts become audit artifacts</text>
+
+  <rect x="460" y="252" width="368" height="118" rx="12" fill="#eaf3ff" stroke="#007aff"/>
+  <text x="480" y="282" font-size="14.5" font-weight="700" fill="#0056b3">2 · Evals for the quality threshold</text>
+  <text x="480" y="305" font-size="12" fill="#3a5a7a">Held-out cases per workflow measure whether the</text>
+  <text x="480" y="322" font-size="12" fill="#3a5a7a">chosen action matches intent. Cost routing grounded</text>
+  <text x="480" y="339" font-size="12" fill="#3a5a7a">in measured quality; every model swap regression-tested.</text>
+  <text x="480" y="358" font-size="12" font-weight="600" fill="#0056b3">"We downgraded and quality held" becomes a number</text>
+
+  <path d="M 232 250 L 232 226 L 339 226 L 339 218" stroke="#007aff" stroke-width="1.8" fill="none" marker-end="url(#arrBlue)"/>
+
+  <text x="32" y="404" font-size="11.5" fill="#8a8a8e">Outside-in sketch from public materials · not affiliated with NMBLR · July 2026</text>
+</svg>
